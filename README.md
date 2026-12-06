@@ -1,4 +1,4 @@
-# Python Learning — 142 lessons, 90 projects
+# Python Learning — 142 lessons, 91 projects
 
 A course in Python that never asks you to type anything in. Every file runs to
 completion on its own, prints its own result, and gives the same output on every
@@ -61,6 +61,7 @@ python Projects/project-87-the-bookshop-prioritizes-acquisitions.py # score acqu
 python Projects/project-88-the-bookshop-balances-branch-stock.py # calculate branch shortages/surpluses, plan stock transfers, preserve donor reserves and export CSV manifest
 python Projects/project-89-the-bookshop-maps-shelf-locations.py # validate shelf codes/capacity, look up titles, print copy labels and export the location map CSV
 python Projects/project-90-the-bookshop-recommends-by-interest.py # match reader interest tags, exclude read titles, rank recommendations, explain matches and export CSV
+python Projects/project-91-the-bookshop-receives-donations.py # screen donated books by condition, update stock only for accepted copies, issue receipts and export an audit CSV
 python python-learning-course/52-for-loop-on-dictionaries.py # looping over keys, values, items()
 python python-learning-course/53-nested-loops.py  # for inside for: people and their skills
 python python-learning-course/54-loop-control-continue-break-pass.py # skip, stop, and the placeholder
